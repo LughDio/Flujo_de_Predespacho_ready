@@ -57,4 +57,6 @@
       port: 3000,
       open: true,
     },
+    base: '/Flujo_de_Predespacho_ready/',
+
   });
