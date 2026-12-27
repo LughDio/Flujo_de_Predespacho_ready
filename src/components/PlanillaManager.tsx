@@ -10,14 +10,15 @@ import { useAppStore } from '../store/useAppStore';
 import { Plus, Trash2, FileText, ChevronRight } from 'lucide-react';
 import { toast } from 'sonner@2.0.3';
 
+// Nombres inventados para la demo
 const DISTRIBUIDORES = [
-  'MAIDA MARTIN',
-  'EPSA CÓRDOBA',
-  'INNER ROSARIO',
-  'GESTIÓN 24',
-  'SERCAR',
-  'VILLALBA',
-  'CORRESNOA'
+  'EXPRESO PUMA',
+  'CÓNDOR CARGAS',
+  'VIZCACHA TRANSPORTES',
+  'ZORRO GRIS LOGÍSTICA',
+  'MULITA FLETES',
+  'GUANACO EXPRESS',
+  'CHAJÁ DISTRIBUCIÓN'
 ];
 
 export function PlanillaManager() {
@@ -100,7 +101,7 @@ export function PlanillaManager() {
               <DialogHeader>
                 <DialogTitle>Crear Planilla Troncal</DialogTitle>
                 <DialogDescription>
-                  Ingrese el nombre del Expreso Troncal (ej: EPSA ROSARIO)
+                  Ingrese el nombre del Expreso Troncal (ej: EXPRESO PUMA)
                 </DialogDescription>
               </DialogHeader>
               <div className="space-y-4 pt-4">
@@ -108,7 +109,7 @@ export function PlanillaManager() {
                   <Label htmlFor="nombre-troncal">Nombre de la Planilla Troncal</Label>
                   <Input
                     id="nombre-troncal"
-                    placeholder="Ej: EPSA ROSARIO"
+                    placeholder="Ej: EXPRESO PUMA"
                     value={nombreTroncal}
                     onChange={(e) => setNombreTroncal(e.target.value)}
                   />
